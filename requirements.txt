@@ -1,0 +1,9 @@
+# Business Analyst Assistant CLI - pinned dependencies
+# Tested with Python 3.10+
+
+pandas==2.2.3
+# numpy==1.26.4
+numpy
+ollama==0.4.4
+rich==13.9.4
+python-dotenv==1.0.1
